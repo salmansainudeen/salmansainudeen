@@ -25,7 +25,7 @@ Building in public: I run my own detection lab, attack it, and document what fir
 
 ### Hands-on
 
-`Wazuh` `Sysmon` `Splunk` `ELK Stack` `Sigma` `MITRE ATT&CK` `Windows Event Logs`
+`Wazuh` `Sysmon` `Procmon` `Splunk` `ELK Stack` `Sigma` `MITRE ATT&CK` `Windows Event Logs`
 
 `Burp Suite` `Nmap` `Nessus` `Metasploit` `Wireshark` `Hydra` `Impacket` `Kali Linux`
 
