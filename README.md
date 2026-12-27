@@ -11,7 +11,9 @@ Building in public: I run my own detection lab, attack it, and document what fir
 
 | Project | What it is |
 |---|---|
-| [**detection-lab**](https://github.com/salmansainudeen/detection-lab) | Wazuh SIEM + Sysmon home lab: 6 Wazuh and Sigma rules mapped to MITRE ATT&CK, real alert triage and a tuning log |
+| [**detection-lab**](https://github.com/salmansainudeen/detection-lab) | Wazuh SIEM + Sysmon home lab: 6 Wazuh and Sigma rules mapped to MITRE ATT&CK, 5 of them tested by running the attack, plus alert triage and a tuning log |
+| [**sentinel-detection-lab**](https://github.com/salmansainudeen/sentinel-detection-lab) | 5 Microsoft Sentinel detections in KQL, tested on 63 sample Windows events (not yet in a live workspace) |
+| [**rag-injection-lab**](https://github.com/salmansainudeen/rag-injection-lab) | Python: 7 prompt-injection attacks on a small support chatbot, cut to 1 by 5 defences on a simulated model |
 | [**brute-force-hunter**](https://github.com/salmansainudeen/brute-force-hunter) | Python: finds SSH brute force, password sprays and success-after-failure logins in `auth.log` |
 | [**ioc-checker**](https://github.com/salmansainudeen/ioc-checker) | Python: checks IPs, domains and hashes on AbuseIPDB and VirusTotal, outputs a ticket-ready CSV |
 | [**wr840n-recon**](https://github.com/salmansainudeen/wr840n-recon) | Passive recon and login-crypto study of a router I own |
@@ -19,13 +21,14 @@ Building in public: I run my own detection lab, attack it, and document what fir
 
 ### What I'm working on now
 
-- **Detection lab:** testing each detection with a real attack, one at a time
+- **Detection lab:** Kerberoasting is the one detection left to test
+- **KQL:** practising on my Sentinel lab
 - **Python for SOC automation:** working through a SOC scripting workbook
 - **PortSwigger Web Security Academy:** labs by vulnerability class
 
 ### Hands-on
 
-`Wazuh` `Sysmon` `Procmon` `Splunk` `ELK Stack` `Sigma` `MITRE ATT&CK` `Windows Event Logs`
+`Wazuh` `Sysmon` `Procmon` `Splunk` `ELK Stack` `Sigma` `KQL` `MITRE ATT&CK` `Windows Event Logs`
 
 `Burp Suite` `Nmap` `Nessus` `Metasploit` `Wireshark` `Hydra` `Impacket` `Kali Linux`
 
